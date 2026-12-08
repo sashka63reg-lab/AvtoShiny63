@@ -1,0 +1,1480 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-08T09:19:22+04:00">
+  <shop>
+    <categories>
+      <category id="1">Зимние шипованные</category>
+      <category id="2">Летние</category>
+      <category id="3">Диски</category>
+      <category id="4">Шиномонтаж</category>
+    </categories>
+    <offers>
+      <offer id="4f5429e14aa6c33a">
+        <name>13 155/70 Sailun Ice blazer WST3</name>
+        <vendor>Sailun</vendor>
+        <price>4000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="515ce0af3ffe9676">
+        <name>13 175/70 Ikon tyres Character ice 5</name>
+        <vendor>Ikon tyres</vendor>
+        <price>4300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="05dae0a7e510a42d">
+        <name>13 175/70 Kama Alga</name>
+        <vendor>Kama</vendor>
+        <price>3150</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="87ef66376ea4c9a9">
+        <name>13 175/70 Tunga Nordway 3</name>
+        <vendor>Tunga</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="024cd9ea528c05f8">
+        <name>13 175/70 Viatti Brina nordico</name>
+        <vendor>Viatti</vendor>
+        <price>3650</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="d9c3eb57c3a5ff8a">
+        <name>14 175/65 Formula Ice</name>
+        <vendor>Formula</vendor>
+        <price>4300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="b1809da2d6b9074f">
+        <name>14 175/65 Ikon tyres Character ice 5</name>
+        <vendor>Ikon tyres</vendor>
+        <price>4350</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="c9425c8deb56c2db">
+        <name>14 175/65 Ikon tyres Character ice 7</name>
+        <vendor>Ikon tyres</vendor>
+        <price>5000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="9dcf198466fde796">
+        <name>14 175/65 Ikon tyres Character ice 8</name>
+        <vendor>Ikon tyres</vendor>
+        <price>5500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="841d1a738a6e5ce5">
+        <name>14 175/65 Ikon tyres Nordman 5</name>
+        <vendor>Ikon tyres</vendor>
+        <price>4350</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="087852c1140b74b0">
+        <name>14 175/65 Kama Alga</name>
+        <vendor>Kama</vendor>
+        <price>3200</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="df3a1aeff5f82f2b">
+        <name>14 175/65 Laufenn i Fit Ice</name>
+        <vendor>Laufenn</vendor>
+        <price>4750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="4d0bb959f4bff99c">
+        <name>14 175/65 Pirelli Ice zero</name>
+        <vendor>Pirelli</vendor>
+        <price>5450</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="f8de5328bf8bee14">
+        <name>14 175/65 Powertrac Snowmarch stud</name>
+        <vendor>Powertrac</vendor>
+        <price>3800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="2864d86ade3e8744">
+        <name>14 175/65 Sailun Ice blazer WST3</name>
+        <vendor>Sailun</vendor>
+        <price>4350</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="519f1a83db84d32b">
+        <name>14 175/65 Tunga Nordway 3</name>
+        <vendor>Tunga</vendor>
+        <price>3600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="1a8ec755f220bc6a">
+        <name>14 175/65 Viatti Brina nordico</name>
+        <vendor>Viatti</vendor>
+        <price>3650</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="f0106b153c4f25b6">
+        <name>14 175/65 Viatti Nodrico2</name>
+        <vendor>Viatti</vendor>
+        <price>3750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="ac1d42638a817951">
+        <name>14 175/65 Yokohama IG55</name>
+        <vendor>Yokohama</vendor>
+        <price>5000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="cee2d1e9c8075970">
+        <name>14 185/60 Kama Alga</name>
+        <vendor>Kama</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="055300e5bf3c54da">
+        <name>14 185/60 Tunga Nordway 3</name>
+        <vendor>Tunga</vendor>
+        <price>3750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="f6fc470030a48b18">
+        <name>14 185/65 Tunga Nordway 2</name>
+        <vendor>Tunga</vendor>
+        <price>3650</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="ca72ef8fb18e3a3f">
+        <name>14 185/65 Viatti Brina nordico</name>
+        <vendor>Viatti</vendor>
+        <price>4000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="2197524a762d204a">
+        <name>14 185/70 Ikon tyres Character ice 5</name>
+        <vendor>Ikon tyres</vendor>
+        <price>4850</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="b8d5927d738efbc1">
+        <name>14 185/70 Kama Alga</name>
+        <vendor>Kama</vendor>
+        <price>3650</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="d7da268427a967a0">
+        <name>14 185/70 Viatti Brina nordico</name>
+        <vendor>Viatti</vendor>
+        <price>4000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="54b4dc83fcde3bbd">
+        <name>14 185/70 Viatti Nodrico2</name>
+        <vendor>Viatti</vendor>
+        <price>4500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="b9bbb4b62aea0f80">
+        <name>15 185/55 Compasal Icebalazer stud</name>
+        <vendor>Compasal</vendor>
+        <price>4000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="818ac5c78d860924">
+        <name>15 185/55 Viatti Brina nordico</name>
+        <vendor>Viatti</vendor>
+        <price>4200</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="c1076613e35956f9">
+        <name>15 185/60 Fortune Polaro ice</name>
+        <vendor>Fortune</vendor>
+        <price>4850</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="525a376059c5b0c8">
+        <name>15 185/60 Ikon tyres Character ice 5</name>
+        <vendor>Ikon tyres</vendor>
+        <price>4950</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="b814eb49ea53b2b0">
+        <name>15 185/60 Ikon tyres Character ice 7</name>
+        <vendor>Ikon tyres</vendor>
+        <price>5250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="b31985e263d8e421">
+        <name>15 185/60 Ikon tyres Character ice 8</name>
+        <vendor>Ikon tyres</vendor>
+        <price>5900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="f17869ecf17d4048">
+        <name>15 185/65 Formula Ice</name>
+        <vendor>Formula</vendor>
+        <price>4800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="f3578af5193bef09">
+        <name>15 185/65 Fortune Polaro ice</name>
+        <vendor>Fortune</vendor>
+        <price>4750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="61faa6c23bb4b6fe">
+        <name>15 185/65 Hankook I-pike RS2</name>
+        <vendor>Hankook</vendor>
+        <price>5500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="2114d2146a203fd2">
+        <name>15 185/65 Ikon tyres Character ice 5</name>
+        <vendor>Ikon tyres</vendor>
+        <price>5100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="5d864d02934da708">
+        <name>15 185/65 Ikon tyres Character ice 7</name>
+        <vendor>Ikon tyres</vendor>
+        <price>5400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="55dfdda936832be0">
+        <name>15 185/65 Ikon tyres Character ice 8</name>
+        <vendor>Ikon tyres</vendor>
+        <price>5750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="30af2535e43475ee">
+        <name>15 185/65 Ikon tyres Nordman 5</name>
+        <vendor>Ikon tyres</vendor>
+        <price>4850</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="9febbda0ad908b81">
+        <name>15 185/65 Laufenn i Fit Ice</name>
+        <vendor>Laufenn</vendor>
+        <price>4950</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="a43153094305b545">
+        <name>15 185/65 Leao tire Winter grip</name>
+        <vendor>Leao</vendor>
+        <price>4500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="9f1dde9b4835fd57">
+        <name>15 185/65 Pirelli Ice zero</name>
+        <vendor>Pirelli</vendor>
+        <price>5500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="f2584b450df606c3">
+        <name>15 185/65 Sailun Ice blazer WST3</name>
+        <vendor>Sailun</vendor>
+        <price>5000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="357ec3ec7a1afd46">
+        <name>15 185/65 Tunga Nordway 3</name>
+        <vendor>Tunga</vendor>
+        <price>4000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="3c1398cc3bb717cf">
+        <name>15 185/65 Viatti Brina nordico</name>
+        <vendor>Viatti</vendor>
+        <price>4000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="a4bba9439c096f7b">
+        <name>15 185/65 Viatti Nodrico2</name>
+        <vendor>Viatti</vendor>
+        <price>4300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="f759e4cb0df9906a">
+        <name>15 195/60 Cordiant Sno-max 7000</name>
+        <vendor>Cordiant</vendor>
+        <price>5250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="c79b3ea00f60555a">
+        <name>15 195/65 Formula Ice</name>
+        <vendor>Formula</vendor>
+        <price>4950</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="0c996b1f1f2638b3">
+        <name>15 195/65 Hankook I-pike RS2</name>
+        <vendor>Hankook</vendor>
+        <price>6050</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="28106787990bb8a6">
+        <name>15 195/65 Ikon tyres Character ice 5</name>
+        <vendor>Ikon tyres</vendor>
+        <price>5150</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="db5a9fc876ada372">
+        <name>15 195/65 Kama Alga</name>
+        <vendor>Kama</vendor>
+        <price>3700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="d50c4040a783454d">
+        <name>15 195/65 Pirelli Ice zero</name>
+        <vendor>Pirelli</vendor>
+        <price>6250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="4a8bf864c1a054a1">
+        <name>15 195/65 Sailun Ice blazer WST3</name>
+        <vendor>Sailun</vendor>
+        <price>4850</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="b5d79c839094e3ec">
+        <name>15 195/65 Viatti Brina nordico</name>
+        <vendor>Viatti</vendor>
+        <price>4400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="4c3297e5d3189a31">
+        <name>15 195/65 Viatti Nodrico2</name>
+        <vendor>Viatti</vendor>
+        <price>4500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="cc47448d11a50f9e">
+        <name>15 205/70 Ikon tyres Character ice 7</name>
+        <vendor>Ikon tyres</vendor>
+        <price>6550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="ee059298c8730121">
+        <name>15 205/70 Ikon tyres Character ice 8</name>
+        <vendor>Ikon tyres</vendor>
+        <price>7500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="806bbf5546aab9a5">
+        <name>15 205/70 Kama Alga SUV</name>
+        <vendor>Kama</vendor>
+        <price>4550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="c1921af345800661">
+        <name>15 205/70 Viatti Brina nordico</name>
+        <vendor>Viatti</vendor>
+        <price>5500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="6afed4290b2f1415">
+        <name>16 195/55 Fortune Polaro ice</name>
+        <vendor>Fortune</vendor>
+        <price>5300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="5256d089be47b0a0">
+        <name>16 205/55 Hankook I-pike RS2</name>
+        <vendor>Hankook</vendor>
+        <price>6650</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="c594a8833e04d8fc">
+        <name>16 205/55 Ikon tyres Character ice 5</name>
+        <vendor>Ikon tyres</vendor>
+        <price>5600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="4a993fd69a91b2f5">
+        <name>16 205/55 Ikon tyres Character ice 7</name>
+        <vendor>Ikon tyres</vendor>
+        <price>6000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="bfb47e41dbc4552e">
+        <name>16 205/55 Ikon tyres Character ice 8</name>
+        <vendor>Ikon tyres</vendor>
+        <price>6850</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="08e33c465b785205">
+        <name>16 205/55 Pirelli Ice zero</name>
+        <vendor>Pirelli</vendor>
+        <price>6850</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="79cb1dad50956cb4">
+        <name>16 205/55 Sailun Ice blazer WST3</name>
+        <vendor>Sailun</vendor>
+        <price>5750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="0cef2ce991d218f1">
+        <name>16 205/55 Viatti Brina nordico</name>
+        <vendor>Viatti</vendor>
+        <price>4500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="7ba4f61a6e1d4b03">
+        <name>16 205/55 Viatti Nodrico2</name>
+        <vendor>Viatti</vendor>
+        <price>4700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="8c3ff40f1b6c9e86">
+        <name>16 205/55 Yokohama IG55</name>
+        <vendor>Yokohama</vendor>
+        <price>6450</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="6507767c6fb24cd6">
+        <name>16 205/60 Formula Ice</name>
+        <vendor>Formula</vendor>
+        <price>5750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="c8b0947017e60c36">
+        <name>16 205/60 Ikon tyres Character ice 5</name>
+        <vendor>Ikon tyres</vendor>
+        <price>6150</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="b2402035dd2b093d">
+        <name>16 205/60 Tunga Nordway 3</name>
+        <vendor>Tunga</vendor>
+        <price>4700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="f494d1a002b84903">
+        <name>16 215/65 Formula Ice</name>
+        <vendor>Formula</vendor>
+        <price>6750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="a573f9393a3b607e">
+        <name>16 215/65 Fortune Polaro ice</name>
+        <vendor>Fortune</vendor>
+        <price>6800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="980c7439e4d5089c">
+        <name>16 215/65 Ikon tyres Character ice 7</name>
+        <vendor>Ikon tyres</vendor>
+        <price>7650</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="153f6769788f1e15">
+        <name>16 215/65 Ikon tyres Character ice 8</name>
+        <vendor>Ikon tyres</vendor>
+        <price>8250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="867352ab2eed3651">
+        <name>16 215/65 Kama Alga SUV</name>
+        <vendor>Kama</vendor>
+        <price>4750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="3f4cc11fa8ceb040">
+        <name>16 215/65 Laufenn i Fit Ice</name>
+        <vendor>Laufenn</vendor>
+        <price>6750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="e9a45f79f6980093">
+        <name>16 215/65 Tunga Nordway 3</name>
+        <vendor>Tunga</vendor>
+        <price>5100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="3fba76e0888b0906">
+        <name>16 215/65 Viatti Brina nordico</name>
+        <vendor>Viatti</vendor>
+        <price>5500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="41830333bd49fcaf">
+        <name>16 215/65 Yokohama IG55</name>
+        <vendor>Yokohama</vendor>
+        <price>7650</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="cc262f05fca299b6">
+        <name>16С 185/75 Kama Alga LT</name>
+        <vendor>Kama</vendor>
+        <price>6000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="b3081cb9f32d1282">
+        <name>17 205/50 Fortune Polaro ice</name>
+        <vendor>Fortune</vendor>
+        <price>7250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="2170c9fac77b6e26">
+        <name>17 205/50 Ikon tyres Character ice 7</name>
+        <vendor>Ikon tyres</vendor>
+        <price>7750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="abf6c37948b54e47">
+        <name>17 205/50 Tracmax X-Privilo S500</name>
+        <vendor>Tracmax</vendor>
+        <price>7250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="f37dee18de7a9396">
+        <name>17 215/60 Ikon tyres Character ice 7</name>
+        <vendor>Ikon tyres</vendor>
+        <price>9750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="0a7703765ae03c8a">
+        <name>17 225/60 Sailun Ice blazer WST3</name>
+        <vendor>Sailun</vendor>
+        <price>7750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="ac7ec5316267aaad">
+        <name>17 225/65 Fortune Polaro ice</name>
+        <vendor>Fortune</vendor>
+        <price>7950</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="6d35e83a1c6d3ffb">
+        <name>17 225/65 Ikon tyres Character ice 7</name>
+        <vendor>Ikon tyres</vendor>
+        <price>8850</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="9580899be90eee58">
+        <name>17 225/65 Sailun Ice blazer WST3</name>
+        <vendor>Sailun</vendor>
+        <price>8500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="1f020b0e9cad5b1b">
+        <name>18 225/55 Formula Ice</name>
+        <vendor>Formula</vendor>
+        <price>9750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="ee5334d10fad383c">
+        <name>18 225/60 Formula Ice</name>
+        <vendor>Formula</vendor>
+        <price>9750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="0cceb9c8405dbbe2">
+        <name>18 225/60 Sailun Ice blazer WST3</name>
+        <vendor>Sailun</vendor>
+        <price>8500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="8dd7c1cbc6b5abbb">
+        <name>18 235/60 Fortune Polaro ice</name>
+        <vendor>Fortune</vendor>
+        <price>8600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="f372524d95671acf">
+        <name>13 155/70 Tracmax X-Privilo TX5</name>
+        <vendor>Tracmax</vendor>
+        <price>2500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="edaf32bd15ce320d">
+        <name>13 175/70 Kama 365</name>
+        <vendor>Kama</vendor>
+        <price>2700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="a688934089a4da4d">
+        <name>14 175/65 Bars SolarFlexx</name>
+        <vendor>Bars</vendor>
+        <price>2750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="6920a229256fde62">
+        <name>14 175/65 Formula Energy</name>
+        <vendor>Formula</vendor>
+        <price>4000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="513543dd1f9fb65d">
+        <name>14 175/65 Ikon tyres Character eco</name>
+        <vendor>Ikon tyres</vendor>
+        <price>3750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="94f04f91d76d9ec2">
+        <name>14 175/65 Kama Grant</name>
+        <vendor>Kama</vendor>
+        <price>2900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="22d944fd9fd1994c">
+        <name>14 175/65 Pirelli Cinturato P1</name>
+        <vendor>Pirelli</vendor>
+        <price>4500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="70e79614b5ef265b">
+        <name>14 175/65 Powertac X66</name>
+        <vendor>Powertac</vendor>
+        <price>2750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="39228dffab89aa00">
+        <name>14 175/65 Triangle TE307</name>
+        <vendor>Triangle</vendor>
+        <price>3300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="c7caae842c699585">
+        <name>14 175/65 Viatti Strada2</name>
+        <vendor>Viatti</vendor>
+        <price>3250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="cf582ad3afe124de">
+        <name>14 185/60 Bars SolarFlexx</name>
+        <vendor>Bars</vendor>
+        <price>3000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="f43eb1c9178b1d03">
+        <name>14 185/60 Compasal Blazer HP</name>
+        <vendor>Compasal</vendor>
+        <price>2750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="758d72be5e43ed08">
+        <name>14 185/60 Formula Energy</name>
+        <vendor>Formula</vendor>
+        <price>4000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="8baa29bd1c66892d">
+        <name>14 185/60 Hankook Kinergy Eco 2</name>
+        <vendor>Hankook</vendor>
+        <price>4900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="8b024ce97bfb14cf">
+        <name>14 185/60 Ikon tyres Character eco</name>
+        <vendor>Ikon tyres</vendor>
+        <price>3800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="b58bb8c20cdadfae">
+        <name>14 185/60 Kama Grant</name>
+        <vendor>Kama</vendor>
+        <price>2900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="cc12cce61dd59f09">
+        <name>14 185/60 Pirelli Cinturato P1</name>
+        <vendor>Pirelli</vendor>
+        <price>4600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="bcff20f4740d05c8">
+        <name>14 185/60 Tracmax X-Privilo TX5</name>
+        <vendor>Tracmax</vendor>
+        <price>3250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="609f6d3b7ec1f1e7">
+        <name>14 185/60 Triangle TE307</name>
+        <vendor>Triangle</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="713335f27400693d">
+        <name>14 185/60 Viatti Strada2</name>
+        <vendor>Viatti</vendor>
+        <price>3400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="3ab4a65fdcb0a970">
+        <name>14 185/65 Bars SolarFlexx</name>
+        <vendor>Bars</vendor>
+        <price>3000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="2981d4e1ecc5bb30">
+        <name>14 185/65 Formula Energy</name>
+        <vendor>Formula</vendor>
+        <price>4250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="e4c74bd76b144f75">
+        <name>14 185/65 Fortune FSR-802</name>
+        <vendor>Fortune</vendor>
+        <price>3150</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="9031b05803832b27">
+        <name>14 185/65 Ikon tyres Character eco</name>
+        <vendor>Ikon tyres</vendor>
+        <price>4200</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="bb8f695a0ce5c70f">
+        <name>14 185/65 Kama 365</name>
+        <vendor>Kama</vendor>
+        <price>3250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="93a1c602772c4dde">
+        <name>14 185/65 Triangle TE307</name>
+        <vendor>Triangle</vendor>
+        <price>3650</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="cfc6958a3a8ad569">
+        <name>14 185/65 Viatti Strada2</name>
+        <vendor>Viatti</vendor>
+        <price>3600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="2695faf0008910a7">
+        <name>14 185/65 Yokohama ES32</name>
+        <vendor>Yokohama</vendor>
+        <price>5000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="da7d5f1b55dacf36">
+        <name>14 185/70 Ikon tyres Character eco</name>
+        <vendor>Ikon tyres</vendor>
+        <price>4450</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="ced1605c5e0a7d7a">
+        <name>14 185/70 Kama 365</name>
+        <vendor>Kama</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="ba4c7f7ea2eaab69">
+        <name>14 185/70 Triangle TE307</name>
+        <vendor>Triangle</vendor>
+        <price>3850</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="3d9ec73249a64d5e">
+        <name>15 185/55 Bars SolarFlexx</name>
+        <vendor>Bars</vendor>
+        <price>3750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="bd6368306d9d423a">
+        <name>15 185/55 Triangle TE307</name>
+        <vendor>Triangle</vendor>
+        <price>3850</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="880aa9a2926d1b69">
+        <name>15 185/55 Viatti Strada2</name>
+        <vendor>Viatti</vendor>
+        <price>3900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="5a1171a4885ceb36">
+        <name>15 185/60 Bars SolarFlexx</name>
+        <vendor>Bars</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="710a91014ff994c5">
+        <name>15 185/60 Fortune FSR-802</name>
+        <vendor>Fortune</vendor>
+        <price>3650</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="b9150f1fc886e3ad">
+        <name>15 185/60 Triangle TE307</name>
+        <vendor>Triangle</vendor>
+        <price>4000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="c716babc385a5e24">
+        <name>15 185/60 Viatti Strada2</name>
+        <vendor>Viatti</vendor>
+        <price>3600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="4ad53a0fadae70e9">
+        <name>15 185/65 Bars SolarFlexx</name>
+        <vendor>Bars</vendor>
+        <price>3250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="cbbac81f21433dd1">
+        <name>15 185/65 Formula Energy</name>
+        <vendor>Formula</vendor>
+        <price>4250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="6858345f2a4b5628">
+        <name>15 185/65 Fortune FSR-802</name>
+        <vendor>Fortune</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="8751cbcc872a8903">
+        <name>15 185/65 Hankook Kinergy Eco 2</name>
+        <vendor>Hankook</vendor>
+        <price>4650</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="cd027938575b5fa7">
+        <name>15 185/65 Ikon tyres Character eco</name>
+        <vendor>Ikon tyres</vendor>
+        <price>4000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="11246fd938d04bb5">
+        <name>15 185/65 Pirelli Cinturato P1</name>
+        <vendor>Pirelli</vendor>
+        <price>4950</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="1056084294efcfd1">
+        <name>15 185/65 Powertac X66</name>
+        <vendor>Powertac</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="9c39fa4b6be1f638">
+        <name>15 185/65 Tracmax X-Privilo TX5</name>
+        <vendor>Tracmax</vendor>
+        <price>3250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="f60161f02d3514c6">
+        <name>15 185/65 Triangle TE307</name>
+        <vendor>Triangle</vendor>
+        <price>3900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="75add502263ddc0a">
+        <name>15 185/65 Viatti Strada2</name>
+        <vendor>Viatti</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="c48f42bd79a4ff39">
+        <name>15 185/65 Yokohama ES32</name>
+        <vendor>Yokohama</vendor>
+        <price>4950</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="02f5391c52a8003c">
+        <name>15 195/55 Viatti Strada2</name>
+        <vendor>Viatti</vendor>
+        <price>4250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="293459140a417a02">
+        <name>15 195/60 Fortune FSR-802</name>
+        <vendor>Fortune</vendor>
+        <price>3750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="15403e44788af8fe">
+        <name>15 195/65 Bars SolarFlexx</name>
+        <vendor>Bars</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="09d8a4eade3589dc">
+        <name>15 195/65 Fortune FSR-802</name>
+        <vendor>Fortune</vendor>
+        <price>3750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="dabcabee66eeeeb8">
+        <name>15 195/65 Kama 365</name>
+        <vendor>Kama</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="a3389b16672df712">
+        <name>15 195/65 Powertac X66</name>
+        <vendor>Powertac</vendor>
+        <price>3750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="a698c26e75e0d73f">
+        <name>15 195/65 Sailun Altrezzo elite</name>
+        <vendor>Sailun</vendor>
+        <price>4250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="cf8ff4794a5a047c">
+        <name>15 195/65 Torero MP47</name>
+        <vendor>Torero</vendor>
+        <price>4200</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="f74d56d07d33800f">
+        <name>15 195/65 Tracmax X-Privilo TX5</name>
+        <vendor>Tracmax</vendor>
+        <price>3750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="9a02a8c306bda8bc">
+        <name>15 195/65 Triangle TE307</name>
+        <vendor>Triangle</vendor>
+        <price>4250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="daa23593a2effde0">
+        <name>15 205/70 Kama 365</name>
+        <vendor>Kama</vendor>
+        <price>4750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="acb624b2539b4b3c">
+        <name>15 205/70 Roadcruza RA1100</name>
+        <vendor>Roadcruza</vendor>
+        <price>7000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="4b77b7c327584bd2">
+        <name>15 205/70 Roadcruza RA7000</name>
+        <vendor>Roadcruza</vendor>
+        <price>7250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="84621b866a6472ce">
+        <name>15 205/70 Viatti Bosco a/t v-237</name>
+        <vendor>Viatti</vendor>
+        <price>5150</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="50c9ff7ec272f7b8">
+        <name>16 205/55 Bars SolarFlexx</name>
+        <vendor>Bars</vendor>
+        <price>3800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="1fe147344431c7a9">
+        <name>16 205/55 Formula Energy</name>
+        <vendor>Formula</vendor>
+        <price>4750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="f2354da54d3fefe4">
+        <name>16 205/55 Fortune FSR-802</name>
+        <vendor>Fortune</vendor>
+        <price>3750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="c4beb59c6093caeb">
+        <name>16 205/55 Hankook Ventus Prime 4</name>
+        <vendor>Hankook</vendor>
+        <price>5500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="5bc4c011f399808a">
+        <name>16 205/55 Ikon tyres Character eco</name>
+        <vendor>Ikon tyres</vendor>
+        <price>4500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="7e28d33e9545a520">
+        <name>16 205/55 Laufenn S Fit2</name>
+        <vendor>Laufenn</vendor>
+        <price>4500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="84899d415ee5664d">
+        <name>16 205/55 Pirelli Cinturato P7</name>
+        <vendor>Pirelli</vendor>
+        <price>5750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="a036ed198113fe63">
+        <name>16 205/55 Sailun Altrezzo elite2</name>
+        <vendor>Sailun</vendor>
+        <price>4750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="290968a1610627f7">
+        <name>16 205/55 Tracmax X-Privilo TX5</name>
+        <vendor>Tracmax</vendor>
+        <price>3750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="5557c8d5d6de45b4">
+        <name>16 205/55 Triangle TE307</name>
+        <vendor>Triangle</vendor>
+        <price>4500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="51738010f8181a0d">
+        <name>16 205/55 Triangle TH202</name>
+        <vendor>Triangle</vendor>
+        <price>4750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="7c5129686d329540">
+        <name>16 205/55 Viatti Strada2</name>
+        <vendor>Viatti</vendor>
+        <price>3750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="8ff8f01f26dedd8e">
+        <name>16 205/60 Bars SolarFlexx</name>
+        <vendor>Bars</vendor>
+        <price>4000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="1609a19075b2172e">
+        <name>16 205/60 Sailun Altrezzo elite</name>
+        <vendor>Sailun</vendor>
+        <price>4800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="58d1107b1631d58c">
+        <name>16 205/60 Tracmax X-Privilo TX5</name>
+        <vendor>Tracmax</vendor>
+        <price>3900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="6f7d0923d2b54266">
+        <name>16 205/60 Triangle TE307</name>
+        <vendor>Triangle</vendor>
+        <price>4800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="f3f8b7e194bb61f6">
+        <name>16 205/60 Yokohama ES32</name>
+        <vendor>Yokohama</vendor>
+        <price>6900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="e6a08af931cd0d27">
+        <name>16 215/65 Bars SolarFlexx</name>
+        <vendor>Bars</vendor>
+        <price>4500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="22f6731ac39c2dae">
+        <name>16 215/65 Hankook Ventus Prime 4</name>
+        <vendor>Hankook</vendor>
+        <price>7500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="be9158cff0308be8">
+        <name>16 215/65 Laufenn G Fit EQ+</name>
+        <vendor>Laufenn</vendor>
+        <price>5850</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="4052a3581c90cefd">
+        <name>16 215/65 Maxxis AT-771 Bravo</name>
+        <vendor>Maxxis</vendor>
+        <price>7500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="97f2cad5ae58dc6b">
+        <name>16 215/65 Pirelli Scorpion Verde</name>
+        <vendor>Pirelli</vendor>
+        <price>7750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="6bd40e5047d3da4a">
+        <name>16 215/65 RoadX RXQuest H/T01</name>
+        <vendor>RoadX</vendor>
+        <price>5000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="6336c45f8acab979">
+        <name>16 215/65 Tracmax X-Privilo TX5</name>
+        <vendor>Tracmax</vendor>
+        <price>4500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="32f5ac00f14e694a">
+        <name>16 215/65 Viatti Bosco a/t v-237</name>
+        <vendor>Viatti</vendor>
+        <price>5250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="368ce49827d0bcac">
+        <name>16 215/65 Yokohama a/t G015</name>
+        <vendor>Yokohama</vendor>
+        <price>9250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="6e0c1a209f5a7cb2">
+        <name>16С 185/75 Kama Euro-131</name>
+        <vendor>Kama</vendor>
+        <price>5250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="c745a2a77ce98ef3">
+        <name>16С 185/75 Powertac Loadking</name>
+        <vendor>Powertac</vendor>
+        <price>4750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="e2781e645c417dcd">
+        <name>17 205/50 RoadX RXMotion DU71</name>
+        <vendor>RoadX</vendor>
+        <price>5000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="1967fdfd035e184e">
+        <name>17 225/65 Bars SolarFlexx</name>
+        <vendor>Bars</vendor>
+        <price>5750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="5000c1f98866a9e9">
+        <name>17 225/65 RoadX RXQuest H/T01</name>
+        <vendor>RoadX</vendor>
+        <price>6000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+      </offer>
+      <offer id="908bbaca70123708">
+        <name>R13 4x98 Kronprinz черный</name>
+        <price>1500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="faa6862572a067da">
+        <name>R14 4x98 ТЗСК болото</name>
+        <price>1500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="ce4f63271d857be2">
+        <name>R14 4х98 ТЗСК серебро</name>
+        <price>1500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="32582869ed63d089">
+        <name>R14 4х98 ТЗСК черные</name>
+        <price>1500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="1cd53186c55495cc">
+        <name>R15 4x100 Логан серебро</name>
+        <price>2000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="7a88a7b938c807bf">
+        <name>R15 4x100 Логан черные</name>
+        <price>2000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="8f2b4705442b261f">
+        <name>R15 4x98 Ваз болото</name>
+        <price>2050</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="0d0389c1dcd24e4b">
+        <name>R15 4x98 Ваз серебро</name>
+        <price>2050</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="741c61e3f0c52715">
+        <name>R15 4x98 Ваз черные</name>
+        <price>2000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="d619693db91ecff7">
+        <name>R15 4х100 Солярис серебро et48</name>
+        <price>2250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="7b669d8e37544798">
+        <name>R15 4х100 Солярис черные ет48</name>
+        <price>2200</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="5cfb6a40df182470">
+        <name>R15 5x100 Поло d57,1 черные</name>
+        <price>2300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="ed05dfffecc3f302">
+        <name>R15 5x139,7 Нива 6" ТЗСК серебро</name>
+        <price>2000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="0cd64fa811186225">
+        <name>R16 4×100 Веста et50 черные</name>
+        <price>3000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="c09bbc8d43003386">
+        <name>R16 4х100 Веста et50 серебро</name>
+        <price>3000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="89a7ed69d082319c">
+        <name>R16 5х114,3 Дастер ТЗСК серебро</name>
+        <price>2700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="b80c36253e34f1a8">
+        <name>R16 5х139,7 Нива 5" Kronprinz серебро</name>
+        <price>2100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="dc810fd9635f90a4">
+        <name>R16 5х139,7 Нива УРБАНЫ серебро</name>
+        <price>2500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="89fd033ead25b733">
+        <name>R17 5х114,3 Рав4 d60,1 черные</name>
+        <price>3750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+      </offer>
+      <offer id="ba0a1846968e6259">
+        <name>Комплексная переобувка (цена указана за 14 диаметр)</name>
+        <price>1700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+      </offer>
+      <offer id="853c1858b42161b3">
+        <name>Правка штампованных дисков (цена указана за 14 диаметр без шины)</name>
+        <price>350</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+      </offer>
+      <offer id="597fa3693c86a3ab">
+        <name>Правка литый дисков (цена указана за 14 диаметр без шины)</name>
+        <price>1500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+      </offer>
+      <offer id="ce7ddcd0cec4c8ec">
+        <name>Ремонт боковых порезов (цена указана без учёта шиномонтажа)</name>
+        <price>1500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+      </offer>
+      <offer id="da7d36f07db9b8a2">
+        <name>Аргонная сварка дисков (цена указана без учёта шиномонтажа)</name>
+        <price>1500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
