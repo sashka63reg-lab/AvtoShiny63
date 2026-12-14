@@ -610,24 +610,10 @@
         <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>
       </offer>
-      <offer id="f37dee18de7a9396">
-        <name>17 215/60 Ikon tyres Character ice 7</name>
-        <vendor>Ikon tyres</vendor>
-        <price>9750</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>1</categoryId>
-      </offer>
       <offer id="0a7703765ae03c8a">
         <name>17 225/60 Sailun Ice blazer WST3</name>
         <vendor>Sailun</vendor>
         <price>7750</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>1</categoryId>
-      </offer>
-      <offer id="ac7ec5316267aaad">
-        <name>17 225/65 Fortune Polaro ice</name>
-        <vendor>Fortune</vendor>
-        <price>7950</price>
         <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>
       </offer>
@@ -663,13 +649,6 @@
         <name>18 225/60 Sailun Ice blazer WST3</name>
         <vendor>Sailun</vendor>
         <price>8500</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>1</categoryId>
-      </offer>
-      <offer id="8dd7c1cbc6b5abbb">
-        <name>18 235/60 Fortune Polaro ice</name>
-        <vendor>Fortune</vendor>
-        <price>8600</price>
         <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>
       </offer>
